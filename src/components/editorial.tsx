@@ -63,6 +63,46 @@ export function EditorialSection({ section }: { section: Section }) {
           <RichText text={p} />
         </p>
       ))}
+      {section.table && (
+        <div className="mt-8 overflow-x-auto">
+          <table className="w-full min-w-[560px] border-collapse text-left text-[15px]">
+            <thead>
+              <tr>
+                {section.table.columns.map((c, i) => (
+                  <th
+                    key={i}
+                    scope="col"
+                    className="label border-b border-line py-3 pr-6 align-bottom text-brand"
+                  >
+                    {c ? c : <span className="sr-only">Area</span>}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {section.table.rows.map((row) => (
+                <tr key={row[0]} className="border-b border-line align-top">
+                  {row.map((cell, i) =>
+                    i === 0 ? (
+                      <th
+                        key={i}
+                        scope="row"
+                        className="w-[24%] py-4 pr-6 font-medium text-ink"
+                      >
+                        {cell}
+                      </th>
+                    ) : (
+                      <td key={i} className="py-4 pr-6 text-muted">
+                        <RichText text={cell} />
+                      </td>
+                    ),
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
       {section.points && (
         <ol className="mt-8">
           {section.points.map((point, i) => (

@@ -31,7 +31,9 @@ export type Section = {
   cards?: Card[];
   cardColumns?: 2 | 3;
   numberedCards?: boolean;
-  // Paragraphs after the figure and cards.
+  // A comparison table, shown after the paragraphs. Cells are rich text.
+  table?: { columns: string[]; rows: string[][] };
+  // Paragraphs after the figure, cards, and table.
   after?: string[];
 };
 
@@ -107,18 +109,13 @@ export const partnershipPages: Record<string, EditorialContent> = {
       "community-hospitals",
       "track-record",
     ],
-    terms: [
-      "service-line",
-      "hospital-based",
-      "referral-pathway",
-      "program-management",
-    ],
     sections: [
       {
         id: "why-pain",
         title: "Why Establish Hospital-Based Pain Management?",
         paragraphs: [
           `About ${painBurden.chronic} U.S. adults live with chronic pain, and for ${painBurden.highImpact} of them it limits life or work on most days or every day (${painBurden.source}). Despite the need, many hospitals lack an organized system for pain management.`,
+          "A hospital-based pain management center is a pain clinic that is part of the hospital rather than a separate private practice, so patients stay within the hospital's records, referrals, and follow-up care.",
           "A fragmented approach, without the right clinical model, shows up across the hospital as five problems:",
         ],
         cards: hospitalChallenges,
@@ -182,12 +179,6 @@ export const partnershipPages: Record<string, EditorialContent> = {
     eyebrow: "Partnership Model",
     lede: "A PMG partnership moves through four phases, from the first conversation about your community's needs to a hospital-based pain center that PMG helps manage for the long term.",
     faqs: ["launch-time", "timing", "staffing", "measurement"],
-    terms: [
-      "program-management",
-      "credentialing",
-      "referral-pathway",
-      "primary-care",
-    ],
     sections: [
       {
         id: "phases",
@@ -198,7 +189,7 @@ export const partnershipPages: Record<string, EditorialContent> = {
         steps: [
           {
             title: phases[0].title,
-            body: `${phases[0].body} The goal is a clear answer on whether a hospital-based pain center makes sense for you.`,
+            body: `${phases[0].body} The goal is a clear answer on whether a hospital-based pain center makes sense for you. [See what to bring to the first conversation](/partnership/financial-model/#first-conversation).`,
           },
           {
             title: phases[1].title,
@@ -210,7 +201,7 @@ export const partnershipPages: Record<string, EditorialContent> = {
           },
           {
             title: phases[3].title,
-            body: `${phases[3].body} Each program has a quarterly KPI scorecard in iStats, PMG's proprietary pain practice management system, covering market capture, quality, provider efficiency, and financials. [See what PMG reports](/results/). Program performance data is reviewed quarterly by key stakeholders.`,
+            body: "We track each program's performance with a quarterly KPI scorecard. We closely track market growth, patient access and continuity, clinical quality, and financial and operating performance against defined targets, helping us see where the program is on track and where it may need attention. The scorecard draws on iStats, PMG's practice management database, which allows us to closely monitor and respond to challenges as they arise and benchmark results against other PMG sites. To learn more about our data-driven approach, visit [Results and Outcomes](/results/).",
           },
         ],
       },
@@ -233,10 +224,55 @@ export const partnershipPages: Record<string, EditorialContent> = {
         title: "Who does what",
         paragraphs: [
           "PMG brings the blueprint, providers, and ongoing program management. The hospital brings the facility, its standing in the community, and the referral network.",
-          "Behind every program, PMG runs the systems that keep it on track: referral management and reporting, quality and exception metrics, financial benchmarking, chart audits, and the training resources and operations manual that ensure consistent, high-quality care.",
-          "The hospital maintains operational control and bills the facility fees. PMG typically bills for and carries the financial risk of the provider's professional services. The joint venture leases underused hospital space and the equipment it needs from the hospital. [See the financial model](/partnership/financial-model/).",
-          "{{TBD: the rest of the responsibility split, including physician recruiting, employment, credentialing, and marketing}}",
         ],
+        // Every cell restates copy PMG has already approved elsewhere on the site.
+        // Marketing is the one row PMG has not confirmed.
+        table: {
+          columns: ["", "PMG", "Hospital"],
+          rows: [
+            [
+              "Program management",
+              "Provides the blueprint and ongoing program management.",
+              "Maintains operational control of the center.",
+            ],
+            [
+              "Facility and equipment",
+              "Helps define the space and scope of services during program design.",
+              "Provides the facility. The joint venture leases underused hospital space and the equipment it needs from the hospital.",
+            ],
+            [
+              "Physicians and APPs",
+              "Recruits and employs APPs and board-certified, fellowship-trained pain physicians.",
+              "Grants privileges through its medical staff process.",
+            ],
+            [
+              "Credentialing",
+              "Handles insurance credentialing, focused on networks that align with the hospital's local payor mix, and supports providers applying for privileges.",
+              "Runs the medical staff process that providers apply through.",
+            ],
+            [
+              "Referrals",
+              "Runs referral management and reporting.",
+              "Brings its standing in the community and the referral network.",
+            ],
+            [
+              "Quality and reporting",
+              "Tracks quality and exception metrics, financial benchmarking, and chart audits, and maintains the training resources and operations manual.",
+              "Receives the program's financial benchmarks from PMG each quarter.",
+            ],
+            [
+              "Billing",
+              "Typically bills for and carries the financial risk of the providers' professional services.",
+              "Bills the facility fees.",
+            ],
+            [
+              "Marketing",
+              "{{TBD: who leads marketing for the center, and what each side contributes}}",
+              "",
+            ],
+          ],
+        },
+        after: ["[See the financial model](/partnership/financial-model/)."],
       },
       {
         id: "built-to-last",
