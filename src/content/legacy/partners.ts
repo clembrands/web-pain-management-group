@@ -1,6 +1,7 @@
 // Generated from inventory/partners.csv: the 40 partner hospitals behind the live
-// /our-partners/ state filter. Names are exactly as the live site shows them, including
-// "Hosplital", until PMG confirms (inventory/partners-to-confirm.csv). City and phone
+// /our-partners/ state filter. Names are as the live site shows them, except where PMG
+// has corrected them (Cole McMath, Pastel, Dec 17, 2026): Perry County Memorial Hospital,
+// Beacon Allegan Pain Management Center, and Maysville for Meadowview. City and phone
 // appear only where the live site has them; guessed cities are never included.
 //
 // Sanity holds partner data once imported (scripts/import-partners.ts). Until then, and
@@ -53,7 +54,7 @@ export const partnerHospitals: PartnerHospital[] = [
     legacyUrl: "/em_portfolios/hancock-pain-management/",
   },
   {
-    name: "Perry County Memorial Hosplital",
+    name: "Perry County Memorial Hospital",
     state: "indiana",
     website: "https://www.pchospital.org/",
     legacyUrl: "/em_portfolios/perry-county-memorial-hosplital/",
@@ -83,7 +84,7 @@ export const partnerHospitals: PartnerHospital[] = [
   {
     name: "MEADOWVIEW INTERVENTIONAL PAIN MANAGEMENT",
     state: "kentucky",
-    city: "Marysville",
+    city: "Maysville",
     phone: "606-759-2180",
     website: "https://www.meadowviewregional.com/pain-management-services",
     legacyUrl: "/em_portfolios/meadowview-interventional-pain-management/",
@@ -117,7 +118,7 @@ export const partnerHospitals: PartnerHospital[] = [
     legacyUrl: "/em_portfolios/northern-maine-medical-center/",
   },
   {
-    name: "Allegan Pain Management Center",
+    name: "Beacon Allegan Pain Management Center",
     state: "michigan",
     city: "Allegan",
     phone: "269-686-4300",

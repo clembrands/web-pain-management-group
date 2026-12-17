@@ -27,9 +27,7 @@ export const stateIntros: Record<string, string[]> = {
     "Patients looking for an appointment should contact the hospital directly; the directory does not list a separate phone number for either program. For hospital leaders in Maine or elsewhere in New England, PMG can explain how a partnership like these is structured and managed.",
   ],
   michigan: [
-    "Three Michigan hospitals partner with PMG, in three different parts of the state. In Allegan, in southwest Michigan, the Allegan Pain Management Center operates at Ascension Borgess Allegan. In Owosso, Memorial Healthcare's Memorial Pain Clinic is in the King Street Professional Building. In West Branch, in northern lower Michigan, MyMichigan Medical Center runs its Spine and Pain Program.",
-    "All three listings below include a phone number and a link to the program's page on the hospital website. Those pages are the best source for hours, directions, and referral steps.",
-    "Each of these programs belongs to its hospital, and appointments are made through the hospital's pain team. Michigan hospital leaders weighing a pain service line can talk with PMG about how these partnerships work.",
+    "Three Michigan hospitals partner with PMG, in three different parts of the state. In Allegan, in southwest Michigan, the Beacon Allegan Pain Management Center operates at Beacon Allegan. In Owosso, Memorial Healthcare's Memorial Pain Clinic is in the King Street Professional Building. In West Branch, in northern lower Michigan, MyMichigan Medical Center runs its Spine and Pain Program.",
   ],
   "north-carolina": [
     "PMG's partner in North Carolina is Columbus Regional, whose pain management service is listed below with a link to its page on the Columbus Regional Healthcare website.",

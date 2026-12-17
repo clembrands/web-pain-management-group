@@ -28,20 +28,31 @@ const live = readFileSync(
     };
   });
 
-test("all 40 partners, names exactly as on the live site", () => {
+// Names PMG corrected (Cole McMath, Pastel, Dec 17, 2026).
+const pmgCorrections: Record<string, string> = {
+  "Perry County Memorial Hosplital": "Perry County Memorial Hospital",
+  "Allegan Pain Management Center": "Beacon Allegan Pain Management Center",
+};
+
+test("all 40 partners, names as on the live site with PMG's corrections", () => {
   assert.equal(partnerHospitals.length, 40);
   assert.deepEqual(
     partnerHospitals.map((p) => [p.state, p.name]),
-    live.map((p) => [p.state, p.name]),
+    live.map((p) => [p.state, pmgCorrections[p.name] ?? p.name]),
   );
   assert.ok(
-    partnerHospitals.some((p) => p.name === "Perry County Memorial Hosplital"),
+    partnerHospitals.some((p) => p.name === "Perry County Memorial Hospital"),
   );
 });
 
+// Cities PMG corrected (Cole McMath, Pastel, Dec 17, 2026).
+const pmgCityCorrections: Record<string, string> = {
+  "MEADOWVIEW INTERVENTIONAL PAIN MANAGEMENT": "Maysville",
+};
+
 test("a city appears only where the live site gave one, never a suggestion", () => {
   for (const [i, p] of partnerHospitals.entries()) {
-    assert.equal(p.city ?? "", live[i].city, p.name);
+    assert.equal(p.city ?? "", pmgCityCorrections[p.name] ?? live[i].city, p.name);
     if (live[i].suggested) assert.equal(p.city, undefined, p.name);
   }
   assert.equal(partnerHospitals.filter((p) => p.city).length, 30);

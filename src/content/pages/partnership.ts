@@ -394,9 +394,11 @@ export const partnershipPages: Record<string, EditorialContent> = {
         id: "investment",
         title: "What the hospital invests",
         paragraphs: [
-          "Limited capital. A PMG program is designed to launch with a small footprint using mostly existing hospital resources: underused space, one procedure room, and four exam rooms, with the procedure equipment and hospital services the program needs. [See the full list](/partnership/how-it-works/#program-needs).",
-          "The joint venture typically leases underused hospital space and the equipment it needs from the hospital.",
-          "{{TBD: typical startup investment by the hospital, what it covers (staffing, working capital), and what PMG contributes}}",
+          // Cole McMath, PMG, Pastel comment, Dec 17, 2026.
+          "Limited capital investment. PMG programs are designed to launch with a small footprint, leveraging existing hospital space, equipment, and support services. A typical program requires just one procedure room and four exam rooms. [See the full list of program requirements](/partnership/how-it-works/#program-needs).",
+          "The joint venture typically leases underutilized space and existing equipment from the hospital, minimizing the need for new capital expenditures while generating revenue from existing hospital assets.",
+          "Programs launch lean and scale as patient demand grows. Startup investment primarily covers staffing expenses prior to revenue generation, medical supplies, working capital, and any necessary equipment the hospital does not already have. PMG provides the expertise, infrastructure, and operational resources to launch, manage, and grow the program.",
+          "During the initial assessment, PMG works with hospital leadership to develop a hospital-specific financial projection outlining the anticipated startup investment, operating expenses, and expected return.",
         ],
       },
       {
@@ -421,7 +423,7 @@ export const partnershipPages: Record<string, EditorialContent> = {
         id: "break-even",
         title: "When the program breaks even",
         paragraphs: [
-          "Across PMG partnerships, a new program typically breaks even {{SAMPLE: breakEven}} of opening. For any one hospital, the answer depends on primary care referral volume, payer mix, and staffing.",
+          "Across PMG partnerships, a new program typically breaks even {{SAMPLE: breakEven}} of opening. For any one hospital, the answer depends on primary care referral volume, payor mix, and staffing.",
         ],
       },
       {
@@ -441,7 +443,7 @@ export const partnershipPages: Record<string, EditorialContent> = {
           "Primary care referral volume and patterns",
           "The pain services you offer today, and where pain patients go now, including the emergency department",
           "Available clinic space and procedure capacity",
-          "Payer mix",
+          "Payor mix",
         ],
       },
     ],
@@ -499,7 +501,7 @@ export const hospitalLeaderQuestions: Question[] = [
     question: "How long until the program breaks even?",
     answer: [
       "A new program typically breaks even {{SAMPLE: breakEven}} of opening.",
-      "The main drivers are primary care referral volume, payer mix, and how quickly clinic schedules fill.",
+      "The main drivers are primary care referral volume, payor mix, and how quickly clinic schedules fill.",
     ],
   },
   {

@@ -100,8 +100,15 @@ export const aboutPages: Record<string, EditorialContent> = {
       },
       {
         id: "our-story",
-        title: "Our story",
-        paragraphs: ["{{TBD: PMG's founding story and history, from PMG}}"],
+        title: "A founder's belief: caring for people",
+        // Cole McMath, PMG, Pastel comment, Dec 17, 2026.
+        paragraphs: [
+          "PMG grew from Dr. Ned's determination to help patients whose lives were limited by pain return to work, family, and the activities that give their lives meaning.",
+          "At the time, healthcare often treated each diagnosis separately. Dr. Ned imagined a more connected approach: a place where patients could be guided through the course of a pain condition, with the right support at each step. The goal was bigger than treating pain. It was helping people return to the roles and activities that make them who they are: parent, grandparent, spouse, employee, business owner, neighbor, friend.",
+          "That belief shaped PMG's approach from the beginning. We built care around patients' needs and progress, with an emphasis on balanced pain treatment and accountability for each patient's best possible outcome. It continues to guide us through the changing demands of healthcare today. It also reminds us that technology alone cannot solve every challenge. Patients can still be left unsure where to turn or how to navigate their pain journey, and need clear guidance and support.",
+          "For patients in rural communities, access to pain care can depend on whether a local hospital can offer and sustain it. Dr. Ned saw how much those hospitals mattered, both as sources of care and as anchors in community life. He believed patients deserved a team that understood the community and was committed to keeping care within reach.",
+          "PMG's model is built on partnership. We share responsibility for making each program work with our partner hospitals. Our success is tied directly to the success of the hospitals we serve. Our shared commitment with local hospitals brings Dr. Ned's founding belief to life, helping communities sustain pain care that supports patients in returning to the people and activities that matter most.",
+        ],
       },
     ],
     related: [

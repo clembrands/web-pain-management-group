@@ -26,11 +26,13 @@ const suggestedCities = [
   "Savannah",
 ];
 
-test("every state has an intro of 100 to 200 words", () => {
+// The floor was 100 words; PMG cut Michigan's intro to one paragraph (Cole McMath,
+// Pastel, Dec 17, 2026), so it is now 50.
+test("every state has an intro of 50 to 200 words", () => {
   for (const s of partnerStates) {
     assert.ok(stateIntros[s.slug], s.slug);
     const words = text(s.slug).split(/\s+/).length;
-    assert.ok(words >= 100 && words <= 200, `${s.slug}: ${words} words`);
+    assert.ok(words >= 50 && words <= 200, `${s.slug}: ${words} words`);
   }
 });
 

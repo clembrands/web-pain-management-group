@@ -23,10 +23,6 @@ export const sampleFigures = {
     value: "8 years",
     note: "Average partnership length. Illustrative; PMG supplies the real figure.",
   },
-  longestPartnershipYears: {
-    value: "17 years",
-    note: "Longest-running partnership still active. Illustrative; PMG's first partnership began in 2004 and PMG was established in 2009. PMG confirms.",
-  },
   patientSatisfaction: {
     value: "4.7 / 5",
     note: "Patient satisfaction score. Illustrative; PMG supplies the survey result and scale.",

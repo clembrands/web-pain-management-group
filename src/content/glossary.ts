@@ -78,7 +78,7 @@ export const glossary: GlossaryTerm[] = [
   },
   {
     id: "payer-mix",
-    term: "Payer mix",
+    term: "Payor mix",
     definition:
       "The share of a center's patients covered by each type of insurance, such as Medicare, Medicaid, and commercial plans, which affects revenue per visit.",
   },

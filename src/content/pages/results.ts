@@ -102,8 +102,8 @@ export const dashboardGroups: MetricGroup[] = [
       },
       {
         label: "Longest-running partnership",
-        definition: "Years since the earliest active partnership launched.",
-        ...sample("longestPartnershipYears"),
+        definition: "Year the earliest active partnership launched.",
+        ...pmg("firstPartnership"),
       },
     ],
   },
