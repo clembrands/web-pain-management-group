@@ -381,7 +381,7 @@ export const hospitalLeaderQuestions: Question[] = [
     id: "structure",
     question: "How is a PMG partnership structured?",
     answer: [
-      "As a joint venture partnership with the hospital as majority owner, and your hospital maintains operational control.",
+      "As a joint venture partnership with your hospital as majority owner, and your hospital maintains operational control.",
       "All revenue and expenses of direct patient care run through the joint venture, and the hospital keeps all downstream revenue, such as lab, imaging, and physical therapy. Three agreements govern the partnership: a management agreement for PMG's services, a services agreement for the services the hospital provides, and an operating agreement for how the partners work together.",
     ],
   },
