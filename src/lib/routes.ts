@@ -105,16 +105,6 @@ export const sections: SiteRoute[] = [
         inMenu: true,
       }),
       route({
-        path: "/partnership/financial-model/",
-        title: "Partnership and Financial Model",
-        description:
-          "How PMG's joint-venture pain management partnerships are structured and funded, explained plainly for hospital CEOs and CFOs.",
-        audience: "hospital",
-        phase: 3,
-        status: "draft",
-        inMenu: true,
-      }),
-      route({
         path: "/partnership/questions/",
         title: "What Hospital Leaders Ask",
         description:

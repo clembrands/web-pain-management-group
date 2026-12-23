@@ -23,10 +23,6 @@ export const heroImages: Record<string, Media> = {
     "balanced-pain-treatment",
     "An empty consultation room in a community hospital clinic, lit by a window",
   ),
-  "/partnership/financial-model/": image(
-    "financial-model",
-    "An empty glass-walled boardroom in a hospital administration wing at sunrise",
-  ),
   "/partnership/questions/": image(
     "questions",
     "Two executives talking across a small table over coffee",

@@ -30,7 +30,6 @@ export default function QuestionsPage() {
       eyebrow="Partnership Model"
       lede="Direct answers to the questions hospital CEOs and CFOs ask before starting a pain management partnership with PMG."
       related={[
-        "/partnership/financial-model/",
         "/partnership/how-it-works/",
         "/results/",
       ]}

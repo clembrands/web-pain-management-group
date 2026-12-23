@@ -35,10 +35,6 @@ export const sampleFigures = {
     value: "-22%",
     note: "Change in pain-related emergency visits. Illustrative; PMG supplies the real change and method.",
   },
-  breakEven: {
-    value: "within 18 months",
-    note: "Typical time to break-even. Illustrative; PMG confirms.",
-  },
   reportingPeriod: {
     value: "Calendar 2025",
     note: "Reporting period shown on dashboard tiles. PMG confirms.",

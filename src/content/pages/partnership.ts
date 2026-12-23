@@ -105,14 +105,13 @@ export const partnershipPages: Record<string, EditorialContent> = {
     lede: "Pain Management Group partners with health systems and independent hospitals to build and manage hospital-based outpatient pain management centers. Your hospital gets PMG's blueprint and ongoing program management. Your community gets safe, responsible pain care close to home.",
     faqs: [
       "why-not-recruit",
-      "other-service-lines",
       "community-hospitals",
       "track-record",
     ],
     sections: [
       {
         id: "why-pain",
-        title: "Why Establish Hospital-Based Pain Management?",
+        title: "Why focus on chronic pain?",
         paragraphs: [
           `About ${painBurden.chronic} U.S. adults live with chronic pain, and for ${painBurden.highImpact} of them it limits life or work on most days or every day (${painBurden.source}). Despite the need, many hospitals lack an organized system for pain management.`,
           "A hospital-based pain management center is a pain clinic that is part of the hospital rather than a separate private practice, so patients stay within the hospital's records, referrals, and follow-up care.",
@@ -138,7 +137,7 @@ export const partnershipPages: Record<string, EditorialContent> = {
       },
       {
         id: "what-makes-pmg-different",
-        title: "What makes PMG different",
+        title: "What makes the PMG model different?",
         points: [
           "Programs are managed through data, with close visibility into how each one performs.",
           "PMG tracks quality outcomes, not just procedure volume. The goal is better results for patients.",
@@ -170,7 +169,6 @@ export const partnershipPages: Record<string, EditorialContent> = {
     related: [
       "/partnership/how-it-works/",
       "/partnership/balanced-pain-treatment/",
-      "/partnership/financial-model/",
       "/partnership/questions/",
     ],
   },
@@ -178,7 +176,7 @@ export const partnershipPages: Record<string, EditorialContent> = {
   "/partnership/how-it-works/": {
     eyebrow: "Partnership Model",
     lede: "A PMG partnership moves through four phases, from the first conversation about your community's needs to a hospital-based pain center that PMG helps manage for the long term.",
-    faqs: ["launch-time", "timing", "staffing", "measurement"],
+    faqs: ["timing", "staffing", "measurement"],
     sections: [
       {
         id: "phases",
@@ -189,7 +187,7 @@ export const partnershipPages: Record<string, EditorialContent> = {
         steps: [
           {
             title: phases[0].title,
-            body: `${phases[0].body} The goal is a clear answer on whether a hospital-based pain center makes sense for you. [See what to bring to the first conversation](/partnership/financial-model/#first-conversation).`,
+            body: `${phases[0].body} The goal is a clear answer on whether a hospital-based pain center makes sense for you.`,
           },
           {
             title: phases[1].title,
@@ -272,7 +270,6 @@ export const partnershipPages: Record<string, EditorialContent> = {
             ],
           ],
         },
-        after: ["[See the financial model](/partnership/financial-model/)."],
       },
       {
         id: "built-to-last",
@@ -284,7 +281,6 @@ export const partnershipPages: Record<string, EditorialContent> = {
       },
     ],
     related: [
-      "/partnership/financial-model/",
       "/partnership/balanced-pain-treatment/",
       "/partnership/questions/",
     ],
@@ -295,8 +291,6 @@ export const partnershipPages: Record<string, EditorialContent> = {
     lede: "Balanced Pain Treatment is PMG's model for pain care that is medically responsible for patients, socially responsible for communities, and financially responsible for the hospitals that provide it. PMG's partner centers are Balanced Pain Treatment Centers.",
     faqs: [
       "responsible-care",
-      "other-service-lines",
-      "compliance",
       "measurement",
     ],
     terms: ["multimodal", "interventional-pain", "fellowship-trained", "app"],
@@ -350,9 +344,6 @@ export const partnershipPages: Record<string, EditorialContent> = {
           "A pain program has to sustain itself to keep serving the community. The PMG model moves patients through a coordinated care path and directs them to the appropriate resources in your hospital, which drives downstream revenue back to the hospital. PMG focuses on three things to grow outpatient volume:",
         ],
         cards: growthFocus,
-        after: [
-          "See how the economics are structured on [Partnership and Financial Model](/partnership/financial-model/).",
-        ],
       },
       {
         id: "measured",
@@ -364,95 +355,10 @@ export const partnershipPages: Record<string, EditorialContent> = {
     ],
     related: [
       "/partnership/how-it-works/",
-      "/partnership/financial-model/",
       "/partnership/questions/",
     ],
   },
 
-  "/partnership/financial-model/": {
-    eyebrow: "Partnership Model",
-    lede: "PMG partnerships are structured as joint ventures between the hospital and PMG. This page explains the structure in plain terms. Numbers for your hospital come from a conversation with your team.",
-    faqs: ["structure", "investment", "revenue", "paid-last", "break-even"],
-    terms: [
-      "joint-venture",
-      "split-bill",
-      "break-even",
-      "payer-mix",
-      "encounter",
-    ],
-    sections: [
-      {
-        id: "structure",
-        title: "How the joint venture is structured",
-        paragraphs: [
-          "Each partnership is a joint venture in which the hospital owns {{PMG: hospitalEquity}} and PMG owns {{PMG: pmgEquity}}. All revenue and expenses of direct patient care run through the joint venture, and the hospital maintains operational control.",
-          "The joint venture is governed by three agreements: a management agreement that sets out PMG's management services, a services agreement that sets out the services the hospital provides, and an operating agreement that sets out how the partners work together.",
-          "The pain management center itself is hospital-based, and your primary care physicians refer patients into it.",
-        ],
-      },
-      {
-        id: "investment",
-        title: "What the hospital invests",
-        paragraphs: [
-          // Cole McMath, PMG, Pastel comment, Dec 17, 2026.
-          "Limited capital investment. PMG programs are designed to launch with a small footprint, leveraging existing hospital space, equipment, and support services. A typical program requires just one procedure room and four exam rooms. [See the full list of program requirements](/partnership/how-it-works/#program-needs).",
-          "The joint venture typically leases underutilized space and existing equipment from the hospital, minimizing the need for new capital expenditures while generating revenue from existing hospital assets.",
-          "Programs launch lean and scale as patient demand grows. Startup investment primarily covers staffing expenses prior to revenue generation, medical supplies, working capital, and any necessary equipment the hospital does not already have. PMG provides the expertise, infrastructure, and operational resources to launch, manage, and grow the program.",
-          "During the initial assessment, PMG works with hospital leadership to develop a hospital-specific financial projection outlining the anticipated startup investment, operating expenses, and expected return.",
-        ],
-      },
-      {
-        id: "revenue",
-        title: "Where the revenue comes from",
-        paragraphs: [
-          "The center earns revenue from outpatient pain management services. Partnerships typically use the Medicare split-bill model: the hospital bills the facility fees, and PMG bills the professional fees and carries their financial risk. The joint venture shares all revenue and expenses of direct patient care.",
-          "The hospital keeps all downstream revenue, such as lab, imaging, and physical therapy.",
-          "The PMG model also moves patients through a coordinated care path and directs them to the appropriate resources in your hospital, which drives downstream revenue back to the hospital: physical and occupational therapy, lab services, radiology, behavioral health, and specialty referrals to orthopedics, neurology, and neurosurgery.",
-        ],
-      },
-      {
-        id: "shared-results",
-        title: "How results are shared",
-        paragraphs: [
-          "PMG is paid in two ways: a modest management fee for its services, and its {{PMG: pmgEquity}} share of the joint venture's excess cash distributions. The hospital receives the other {{PMG: hospitalEquity}}.",
-          "PMG is not paid from professional fees. Its compensation comes from the joint venture, which the hospital's facility fees fund.",
-          "And PMG is paid last. Until the joint venture has paid the hospital for all of its costs, such as space and equipment leases, staff salaries and benefits, and hospital-purchased services, PMG receives nothing. PMG earns its share only when the program is working for the hospital.",
-        ],
-      },
-      {
-        id: "break-even",
-        title: "When the program breaks even",
-        paragraphs: [
-          "Across PMG partnerships, a new program typically breaks even {{SAMPLE: breakEven}} of opening. For any one hospital, the answer depends on primary care referral volume, payor mix, and staffing.",
-        ],
-      },
-      {
-        id: "financial-reporting",
-        title: "How the finances are reported",
-        paragraphs: [
-          "Each quarter, PMG reports the program's financial benchmarks to the partner hospital: encounters, charges and revenue per encounter, expenses, and net operating margin, alongside net operating income against budget on the program's KPI scorecard.",
-        ],
-      },
-      {
-        id: "first-conversation",
-        title: "What to bring to the first conversation",
-        paragraphs: [
-          "These inputs make a hospital-specific evaluation possible:",
-        ],
-        points: [
-          "Primary care referral volume and patterns",
-          "The pain services you offer today, and where pain patients go now, including the emergency department",
-          "Available clinic space and procedure capacity",
-          "Payor mix",
-        ],
-      },
-    ],
-    related: [
-      "/partnership/questions/",
-      "/partnership/how-it-works/",
-      "/results/",
-    ],
-  },
 };
 
 // /partnership/questions/. Each question is worded the way a hospital CEO or CFO asks it,
@@ -475,33 +381,8 @@ export const hospitalLeaderQuestions: Question[] = [
     id: "structure",
     question: "How is a PMG partnership structured?",
     answer: [
-      "As a joint venture in which your hospital owns {{PMG: hospitalEquity}} and PMG owns {{PMG: pmgEquity}}, and your hospital maintains operational control.",
+      "As a joint venture partnership with the hospital as majority owner, and your hospital maintains operational control.",
       "All revenue and expenses of direct patient care run through the joint venture, and the hospital keeps all downstream revenue, such as lab, imaging, and physical therapy. Three agreements govern the partnership: a management agreement for PMG's services, a services agreement for the services the hospital provides, and an operating agreement for how the partners work together.",
-      "[Partnership and Financial Model](/partnership/financial-model/) explains the structure in plain terms.",
-    ],
-  },
-  {
-    id: "investment",
-    question: "What does the hospital have to invest to launch the program?",
-    answer: [
-      "Limited capital: a PMG program launches with a small footprint using mostly existing hospital resources, such as underused space, one procedure room, four exam rooms, a C-arm, and radiofrequency ablation equipment.",
-      "{{TBD: typical hospital startup investment and what it covers, confirmed by PMG}}. [See what a program needs](/partnership/how-it-works/#program-needs).",
-    ],
-  },
-  {
-    id: "launch-time",
-    question: "How long does it take to launch a program?",
-    answer: [
-      "Most partnerships welcome their first patient within six months of a signed agreement.",
-      "We work with each hospital to build a timeline that fits local needs and supports timely access to care. [See the four phases](/partnership/how-it-works/).",
-    ],
-  },
-  {
-    id: "break-even",
-    question: "How long until the program breaks even?",
-    answer: [
-      "A new program typically breaks even {{SAMPLE: breakEven}} of opening.",
-      "The main drivers are primary care referral volume, payor mix, and how quickly clinic schedules fill.",
     ],
   },
   {
@@ -510,14 +391,13 @@ export const hospitalLeaderQuestions: Question[] = [
     answer: [
       "Through outpatient pain management services at the hospital-based center, and the downstream services those patients receive in your hospital.",
       "The PMG model moves patients through a coordinated care path and directs them to the appropriate resources in your hospital, such as physical therapy, imaging, lab services, and specialty care, instead of losing them to other systems. The hospital keeps all of that downstream revenue.",
-      "Under the Medicare split-bill model most partnerships use, the hospital bills the facility fees, PMG bills the professional fees and carries their risk, and the joint venture shares all revenue and expenses of direct patient care. [See the financial model](/partnership/financial-model/).",
     ],
   },
   {
     id: "control",
     question: "Will the center carry our name, and who makes the decisions?",
     answer: [
-      "Partner centers carry the hospital's name and with {{PMG: hospitalEquity}} equity in the joint venture, the hospital maintains operational control.",
+      "Partner centers carry the hospital's name, and as majority owner with a controlling interest in the joint venture, the hospital maintains operational control.",
       "See every partner center on [Our Partners](/our-partners/).",
     ],
   },
@@ -525,7 +405,7 @@ export const hospitalLeaderQuestions: Question[] = [
     id: "staffing",
     question: "Who recruits and employs the physicians and APPs?",
     answer: [
-      "PMG recruits and employs APPs and board-certified, fellowship-trained pain physicians who staff the program. We also handle insurance credentialing, focusing on insurance networks that align with the hospital's local payor mix. Additionally, with PMG support, providers apply for privileges through the hospital's medical staff process.",
+      "PMG recruits and employs APPs and board-certified, fellowship-trained pain physicians who staff the program. Additionally, with PMG support, providers apply for privileges through the hospital's medical staff process.",
       "For more information about how physicians and APPs contribute to care, visit [For Providers](/providers/).",
     ],
   },
@@ -535,14 +415,14 @@ export const hospitalLeaderQuestions: Question[] = [
       "How do you keep pain care, including opioid prescribing, responsible?",
     answer: [
       "Every PMG partner center follows the Balanced Pain Treatment model, which is built to be medically, socially, and financially responsible.",
-      "Medication is managed when appropriate, safe, and evidence-based, as one part of a plan that includes procedures and other hospital services. Each quarter PMG audits a fixed number of charts at every center, checking prescription monitoring, risk screening, drug screens, whether naloxone is offered alongside opioid prescriptions, and prescribing levels against PMG targets. [The Balanced Pain Treatment Model](/partnership/balanced-pain-treatment/) explains the approach.",
+      "Under the [Balanced Pain Treatment Model](/partnership/balanced-pain-treatment/), medication is managed when appropriate, safe, and evidence-based, as one part of a plan that includes procedures and other hospital services. Each quarter PMG audits a fixed number of charts at every center, checking prescription monitoring, risk screening, drug screens, whether naloxone is offered alongside opioid prescriptions, and prescribing levels against PMG targets.",
     ],
   },
   {
     id: "measurement",
     question: "How will we know whether the program is working?",
     answer: [
-      "By its numbers: every program has a quarterly KPI scorecard covering market capture, quality, provider effectiveness, and net operating income, each against a target.",
+      "By its numbers: every program has a quarterly KPI scorecard covering quality, provider effectiveness, market capture, and financial performance, each against a target.",
       "The scorecard is built from iStats, PMG's program data system, with consistent definitions and benchmarking against PMG's other sites. Behind it sit referral, quality, pain improvement, audit, productivity, and financial reports. See them on [Results and Outcomes](/results/).",
     ],
   },
@@ -550,35 +430,16 @@ export const hospitalLeaderQuestions: Question[] = [
     id: "community-hospitals",
     question: "Will this work at a community hospital our size?",
     answer: [
-      "Yes. PMG designs each program around the community it serves, including local patient needs, hospital resources, referral patterns, and growth goals.",
+      "PMG designs each program around the community it serves, including local patient needs, hospital resources, referral patterns, and growth goals.",
       "A program can begin with a focused footprint and make use of existing hospital resources, then adapt as demand changes.",
       "PMG partners with both independent hospitals and larger health systems. The right model depends on your community, not the size of your hospital. You can browse our partners by state on [Our Partners](/our-partners/).",
     ],
   },
   {
     id: "track-record",
-    question: "How long has PMG been doing this, and do hospitals stay?",
+    question: "How long has PMG been doing this?",
     answer: [
-      "PMG's first hospital partnership began in {{PMG: firstPartnership}}, and Pain Management Group was established in {{PMG: established}}. PMG reports {{PMG: partnerRetention}} partner retention over the past two years. The average partnership has run {{SAMPLE: avgPartnershipYears}}.",
-      "Patrick J. Martin of Fisher-Titus Medical Center says the hospital started its program with PMG in 2009. [Read what partner leaders say](/results/testimonials/).",
-    ],
-  },
-  {
-    id: "other-service-lines",
-    question:
-      "Will a pain program take business from our orthopedics or primary care physicians?",
-    answer: [
-      "It is built to do the opposite: the pain center refers patients on to your other services, and works with orthopedics, neurology, and neurosurgery through two-way referrals and shared care plans.",
-      "Primary care physicians refer patients into the hospital's own pain center, which sends them on to physical and occupational therapy, lab services, radiology, behavioral health, and specialty care as needed. Patients stay within your hospital from referral through treatment. [See pain management's role in the hospital](/partnership/balanced-pain-treatment/#care-network).",
-    ],
-  },
-  {
-    id: "compliance",
-    question:
-      "How does the partnership handle compliance, including Stark law, opioid scrutiny, and billing?",
-    answer: [
-      "Regulatory compliance is one of the three pillars of every PMG partnership: safe, high-quality care that keeps pace as federal and state requirements change. Each quarter PMG audits a fixed number of charts and procedure time-outs at every center, and iStats supports MIPS reporting.",
-      "{{TBD: how the joint venture is structured for Stark and anti-kickback compliance, and how documentation and billing are reviewed}}. PMG works only with hospitals and knows the compliance questions hospital leaders ask. [Read how PMG keeps pain care responsible](/partnership/balanced-pain-treatment/#monitored).",
+      "PMG's first hospital partnership began in {{PMG: firstPartnership}}, and Pain Management Group was established in {{PMG: established}}. PMG reports {{PMG: partnerRetention}} partner retention over the past two years.",
     ],
   },
   {
@@ -588,14 +449,6 @@ export const hospitalLeaderQuestions: Question[] = [
     answer: [
       "It can make sense to start with a conversation, even if there are competing priorities. The first phase helps determine whether a pain management program fits your community's needs and that can inform where it belongs among your list of priorities. The assessment focuses on your community's need and where pain patients go today, using information your team already has where possible. It gives you a clearer picture before the hospital commits to a program or any open date for patient care.",
       "If you decide to move forward, the program launches in phases, starting small and using mostly existing hospital resources. [See the four phases](/partnership/how-it-works/).",
-    ],
-  },
-  {
-    id: "paid-last",
-    question: "When does PMG get paid?",
-    answer: [
-      "Only after your hospital does. Until the joint venture has paid the hospital for all of its costs, such as space and equipment leases, staff salaries and benefits, and hospital-purchased services, PMG does not see a dime.",
-      "That is what aligned incentives mean in practice: PMG is a partner, not a vendor, and it earns its share only when the program is working for the hospital. [See how results are shared](/partnership/financial-model/#shared-results).",
     ],
   },
 ];

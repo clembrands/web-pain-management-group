@@ -80,20 +80,6 @@ const sectionIntents: Record<string, Intent> = {
     pmgInput:
       "Treatment plan components and prescribing protocols (clinical sign-off)",
   },
-  "/partnership/financial-model/": {
-    question:
-      "How is a PMG partnership structured and how does it pay for itself?",
-    phrases: [
-      "hospital pain management joint venture",
-      "pain management program ROI hospital",
-      "pain clinic revenue for hospitals",
-      "hospital service line financial model",
-    ],
-    priority: "P1",
-    actions: template + "; worked example only with PMG-confirmed figures",
-    pmgInput:
-      "Structure, startup investment, billing and revenue share, break-even",
-  },
   "/partnership/questions/": {
     question:
       "What do hospital leaders ask before partnering, and what are the answers?",
