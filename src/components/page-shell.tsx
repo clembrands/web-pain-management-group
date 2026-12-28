@@ -157,7 +157,7 @@ export function PageShell({
             <h1 className="display-md display-sans hero-title mt-6">
               {route.title}
             </h1>
-            <p className="mt-8 max-w-xl text-base text-[#c4d3df] md:text-lg">
+            <p className="[&_a]:text-sky [&_a]:hover:text-white mt-8 max-w-xl text-base text-[#c4d3df] md:text-lg">
               <RichText text={lede ?? route.description} />
             </p>
             {(action || secondary) && (
