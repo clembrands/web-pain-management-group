@@ -50,7 +50,7 @@ export const getPartnerHospitals = cache(
   async (): Promise<PartnerHospital[]> => {
     if (!client) return partnerHospitals;
     const records = await client.fetch<PartnerHospital[]>(
-      `*[_type == "partner" && defined(state)] | order(name asc){name, state, city, phone, website, legacyUrl}`,
+      `*[_type == "partner" && defined(state)] | order(name asc){name, hospital, state, city, phone, website, legacyUrl}`,
       {},
       { next: { revalidate: 60, tags: ["site-content"] } },
     );

@@ -5,7 +5,7 @@ import { PageShell } from "@/components/page-shell";
 import { PageFaqs } from "@/components/page-faqs";
 import { fillState, stateFaqs } from "@/content/pages/patient-faqs";
 import { PartnerMap } from "@/components/partner-map";
-import { PartnerCard } from "@/components/partner-list";
+import { byHospitalName, PartnerCard } from "@/components/partner-list";
 import { partnerStates } from "@/content/legacy/states";
 import { stateIntros } from "@/content/pages/partner-states";
 import { getPartnerHospitals } from "@/sanity/lib/content";
@@ -27,11 +27,11 @@ export default async function StatePage({ params }: Props) {
   const state = partnerStates.find((s) => s.slug === slug);
   if (!state) notFound();
   const path = `/our-partners/${slug}/`;
-  const partners = (await getPartnerHospitals()).filter(
-    (p) => p.state === slug,
-  );
+  const partners = (await getPartnerHospitals())
+    .filter((p) => p.state === slug)
+    .sort(byHospitalName);
 
-  // ItemList of the partner hospitals. Address fields appear only where the live site had them.
+  // ItemList of the partner hospitals. Phone numbers appear only where the live site had them.
   const itemList = {
     "@context": "https://schema.org",
     "@type": "ItemList",

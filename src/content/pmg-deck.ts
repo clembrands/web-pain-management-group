@@ -29,14 +29,21 @@ export const values: Card[] = [
   },
 ];
 
-// Slide 3. CDC, Morbidity and Mortality Weekly Report, September 2018 (2016 data).
+// Slide 3, updated to CDC's newest figures at PMG's request, without links (Cole McMath,
+// Pastel, Dec 22, 2026). Chronic pain: "Early Release of Selected Estimates Based on Data
+// From the 2025 National Health Interview Survey" (NCHS, May 2026), Jan-Dec 2025, 20.8%
+// (95% CI 20.1 to 21.5), pain on most days or every day in the past 3 months:
+// cdc.gov/nchs/data/nhis/earlyrelease/Early-Release-of-Selected-Estimates-Based-on-Data-from-the-2025.pdf
+// CDC has not published a 2025 figure for high-impact chronic pain. Its newest is 2023,
+// 8.5%, NCHS Data Brief 518: cdc.gov/nchs/products/databriefs/db518.htm
 export const painBurden = {
-  chronic: "50 million",
-  chronicLabel: "U.S. adults living with chronic pain",
-  highImpact: "19.6 million",
-  highImpactLabel: "whose pain limits life or work on most days or every day",
-  source:
-    "[CDC, Morbidity and Mortality Weekly Report, 2018](https://www.cdc.gov/mmwr/volumes/67/wr/mm6736a2.htm), 2016 data",
+  chronic: "20.8%",
+  chronicLabel: "of U.S. adults live with chronic pain (2025)",
+  chronicSource: "CDC, National Health Interview Survey, 2025",
+  highImpact: "8.5%",
+  highImpactLabel:
+    "have pain that limits life or work on most days or every day (2023)",
+  source: "CDC, National Health Interview Survey, 2025 and 2023",
 };
 
 // Slide 4.

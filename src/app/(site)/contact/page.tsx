@@ -19,7 +19,7 @@ export default async function ContactPage() {
       path="/contact/"
       eyebrow="Contact"
       lede="Schedule a call with Pain Management Group about a pain management program for your hospital. Looking for pain care? Find a partner clinic in your state."
-      secondary={{ label: "Find a Clinic", href: "/our-partners/" }}
+      secondary={{ label: "Find a Clinic", href: "/find-a-clinic/" }}
     >
       <section
         id="schedule-a-call"
@@ -85,7 +85,7 @@ export default async function ContactPage() {
             Appointments are made directly with the hospital pain center. Find a
             PMG partner clinic in your state.
           </p>
-          <Link href="/our-partners/" className="button button-outline mt-6">
+          <Link href="/find-a-clinic/" className="button button-outline mt-6">
             Find a Clinic
           </Link>
         </div>

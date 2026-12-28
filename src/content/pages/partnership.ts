@@ -103,18 +103,14 @@ export const partnershipPages: Record<string, EditorialContent> = {
   "/partnership/": {
     eyebrow: "For hospital leaders",
     lede: "Pain Management Group partners with health systems and independent hospitals to build and manage hospital-based outpatient pain management centers. Your hospital gets PMG's blueprint and ongoing program management. Your community gets safe, responsible pain care close to home.",
-    faqs: [
-      "why-not-recruit",
-      "community-hospitals",
-      "track-record",
-    ],
+    faqs: ["why-not-recruit", "community-hospitals", "track-record"],
     sections: [
       {
         id: "why-pain",
         title: "Why focus on chronic pain?",
         paragraphs: [
-          `About ${painBurden.chronic} U.S. adults live with chronic pain, and for ${painBurden.highImpact} of them it limits life or work on most days or every day (${painBurden.source}). Despite the need, many hospitals lack an organized system for pain management.`,
-          "A hospital-based pain management center is a pain clinic that is part of the hospital rather than a separate private practice, so patients stay within the hospital's records, referrals, and follow-up care.",
+          `About one in five U.S. adults (${painBurden.chronic}) lives with chronic pain, meaning pain on most days or every day (${painBurden.chronicSource}). Despite the need, many hospitals lack an organized system for pain management.`,
+          "Chronic pain touches more than one department. Patients turn up in the emergency department and in primary care, or leave the community to find help. A hospital-based pain management center gives them one place to go. Because the center is part of the hospital rather than a separate private practice, patients stay within the hospital's records, referrals, and follow-up care.",
           "A fragmented approach, without the right clinical model, shows up across the hospital as five problems:",
         ],
         cards: hospitalChallenges,
@@ -138,6 +134,9 @@ export const partnershipPages: Record<string, EditorialContent> = {
       {
         id: "what-makes-pmg-different",
         title: "What makes the PMG model different?",
+        paragraphs: [
+          "These are the differences a hospital sees when it partners with PMG instead of building a pain program on its own, relying on community pain providers, or going without an organized program:",
+        ],
         points: [
           "Programs are managed through data, with close visibility into how each one performs.",
           "PMG tracks quality outcomes, not just procedure volume. The goal is better results for patients.",
@@ -289,10 +288,7 @@ export const partnershipPages: Record<string, EditorialContent> = {
   "/partnership/balanced-pain-treatment/": {
     eyebrow: "Partnership Model",
     lede: "Balanced Pain Treatment is PMG's model for pain care that is medically responsible for patients, socially responsible for communities, and financially responsible for the hospitals that provide it. PMG's partner centers are Balanced Pain Treatment Centers.",
-    faqs: [
-      "responsible-care",
-      "measurement",
-    ],
+    faqs: ["responsible-care", "measurement"],
     terms: ["multimodal", "interventional-pain", "fellowship-trained", "app"],
     sections: [
       {
@@ -353,12 +349,8 @@ export const partnershipPages: Record<string, EditorialContent> = {
         ],
       },
     ],
-    related: [
-      "/partnership/how-it-works/",
-      "/partnership/questions/",
-    ],
+    related: ["/partnership/how-it-works/", "/partnership/questions/"],
   },
-
 };
 
 // /partnership/questions/. Each question is worded the way a hospital CEO or CFO asks it,
@@ -398,7 +390,7 @@ export const hospitalLeaderQuestions: Question[] = [
     question: "Will the center carry our name, and who makes the decisions?",
     answer: [
       "Partner centers carry the hospital's name, and as majority owner with a controlling interest in the joint venture, the hospital maintains operational control.",
-      "See every partner center on [Our Partners](/our-partners/).",
+      "See every partner center on [Find a Clinic](/find-a-clinic/).",
     ],
   },
   {

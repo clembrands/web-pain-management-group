@@ -35,6 +35,10 @@ export const heroImages: Record<string, Media> = {
     "our-partners",
     "A quiet tree-lined street leading to a modern community hospital at sunrise",
   ),
+  "/find-a-clinic/": image(
+    "contact",
+    "A welcoming reception desk in a hospital outpatient clinic",
+  ),
   "/providers/": image(
     "providers",
     "An interventional pain procedure suite with imaging equipment, ready for the day",

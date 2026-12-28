@@ -56,7 +56,7 @@ export function Breadcrumbs({
 const primaryAction = {
   hospital: { label: "Schedule a Call", href: scheduleCallHref },
   provider: { label: "View Opportunities", href: "/providers/opportunities/" },
-  patient: { label: "Find a Clinic", href: "/our-partners/" },
+  patient: { label: "Find a Clinic", href: "/find-a-clinic/" },
 } as const;
 
 export type HeroLink = { label: string; href: string };
@@ -88,8 +88,10 @@ export function PageShell({
   eyebrow,
   lede,
   media: mediaOverride,
+  primary,
   secondary: secondaryOverride,
   related = [],
+  closing = true,
   children,
 }: {
   path: string;
@@ -98,15 +100,20 @@ export function PageShell({
   eyebrow?: string;
   lede?: string;
   media?: Media;
+  // The hero's first button. Defaults to the audience's main action.
+  primary?: HeroLink;
   // The hero's second button. Defaults to the audience's next page; null hides it.
   secondary?: HeroLink | null;
   related?: string[];
+  // The closing CTA. Off where it would only link back to the same page.
+  closing?: boolean;
   children?: React.ReactNode;
 }) {
   const route = routeOverride ?? getRoute(path);
   const media = mediaOverride ?? heroImageFor(path);
   const action =
-    route.audience === "utility" ? undefined : primaryAction[route.audience];
+    primary ??
+    (route.audience === "utility" ? undefined : primaryAction[route.audience]);
   const secondary =
     secondaryOverride !== undefined
       ? secondaryOverride
@@ -175,7 +182,7 @@ export function PageShell({
       </section>
       {children}
       {related.length > 0 && <RelatedLinks paths={related} />}
-      <EndCta audience={route.audience} />
+      {closing && <EndCta audience={route.audience} />}
     </>
   );
 }

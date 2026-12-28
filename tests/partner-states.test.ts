@@ -12,8 +12,8 @@ const sentences = (slug: string) =>
     .map((s) => s.trim())
     .filter(Boolean);
 
-// Cities suggested for partners the live site gives no address for. They must never be
-// published (inventory/partners-to-confirm.csv).
+// Cities the live site did not give. The directory now shows them, from each hospital's own
+// website (inventory/partner-hospitals.csv); the intros stay as PMG has reviewed them.
 const suggestedCities = [
   "Eldorado",
   "Du Quoin",

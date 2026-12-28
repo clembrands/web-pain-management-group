@@ -222,6 +222,16 @@ export const sections: SiteRoute[] = [
     ],
   }),
   route({
+    path: "/find-a-clinic/",
+    title: "Find a Pain Management Clinic",
+    seoTitle: "Find a Pain Management Clinic Near You | PMG",
+    navLabel: "Find a Clinic",
+    description: `Find a hospital-based pain management clinic near you: every Pain Management Group partner pain center in ${directory.states} states, with city, and phone where listed.`,
+    audience: "patient",
+    phase: 5,
+    status: "draft",
+  }),
+  route({
     path: "/pain-education/",
     title: "Pain Education",
     description:

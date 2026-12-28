@@ -25,7 +25,7 @@ export const specialistNote = {
 export const whereOffered = {
   title: "Where this care is offered",
   body: "PMG partner hospitals run pain management centers in ten states. Each center is part of its hospital, and appointments are made directly with the center.",
-  link: { label: "Find a partner center by state", href: "/our-partners/" },
+  link: { label: "Find a partner center by state", href: "/find-a-clinic/" },
 };
 
 // Category introductions for the Pain Education hub.

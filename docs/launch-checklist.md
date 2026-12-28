@@ -20,12 +20,11 @@ each build phase finds them. **Blockers** stop the launch; the rest can follow w
 --launch` fail while any page still shows one.
 - [ ] Every item in `deliverables/PMG-items-to-confirm.md` is closed. That file is the one
       list sent to PMG; every `{{TBD: ...}}` on the site maps to an item in it.
-- [x] Pain statistics on Home and `/partnership/` (from PMG's deck): 50 million U.S. adults
-      with chronic pain, 19.6 million with high-impact chronic pain, cited to CDC, MMWR
-      67(36), September 2018, 2016 data,
-      https://www.cdc.gov/mmwr/volumes/67/wr/mm6736a2.htm. Checked against the report in
-      September 2026. (They replace the Institute of Medicine's 100 million, which counts
-      differently, so the two are not shown side by side.)
+- [x] Pain statistics on Home and `/partnership/`, updated at PMG's request (Cole McMath,
+      Pastel, December 22, 2026): 20.8% of U.S. adults with chronic pain (CDC, NHIS Early
+      Release, full-year 2025) and, on Home only, 8.5% with high-impact chronic pain (NCHS
+      Data Brief 518, 2023, CDC's newest figure for it). Shown without links. Checked
+      against both reports December 28, 2026; sources in `src/content/pmg-deck.ts`.
 - [ ] PMG's clinical team reviews the copy written from the partnership deck on
       `/partnership/balanced-pain-treatment/` (treatment plan, care network, chart and
       time-out audits) and the answer on responsible prescribing.
@@ -33,6 +32,8 @@ each build phase finds them. **Blockers** stop the launch; the rest can follow w
       including opioid prescribing, responsible?" (clinical team). The exit question was
       removed at PMG's request (September 2026).
 - [ ] Partner names and cities confirmed (section 7 of `deliverables/PMG-items-to-confirm.md`).
+      Hospital names and the ten missing cities now come from each hospital's own site
+      (`inventory/partner-hospitals.csv`); PMG still has to look them over.
       Update `src/content/legacy/partners.ts` and `inventory/partners-to-confirm.csv`, then
       re-run `npm run import:content`.
 - [ ] Permission to show partner hospital logos.

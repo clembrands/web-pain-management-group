@@ -213,6 +213,21 @@ on it (`docs/seo-geo-sitemap.md`, `docs/photography-direction.md`) are supersede
   different".
 - Samples retired: `firstYear`, `timeToFirstPatient`.
 
+## PMG's December 22 notes, second round (December 28, 2026)
+
+- **Our Partners and the state pages lead with hospital names**, city, and state, with the
+  pain center's name under it on state pages. This replaces the rule above about the ten
+  partners with no address: PMG asked for a city and state on every hospital, so they come
+  from each hospital's own website (`inventory/partner-hospitals.csv`). Center names stay as
+  they are.
+- **For Patients** replaces Pain Education in the header, with Find a Clinic and Pain
+  Education under it. `/find-a-clinic/` is new and lists every pain center, the list Our
+  Partners used to show. No existing URL changed. Patient testimonials join the menu when
+  PMG supplies them.
+- The logo scroll from Home also runs on Our Partners.
+- **Chronic pain figures** move from CDC's 2016 data to 2025 (20.8%). CDC has no 2025 figure
+  for high-impact chronic pain, so Home shows its newest, 2023 (8.5%), labeled as 2023.
+
 ## Review-build routes (301)
 
 | Review route                                   | Rev 2.0 destination                             |

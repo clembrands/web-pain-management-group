@@ -3,15 +3,16 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
-import { headerNav, utilityNav } from "@/lib/navigation";
+import { headerNav, utilityNav, type NavItem } from "@/lib/navigation";
 import { scheduleCallHref } from "@/lib/site";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const close = () => setOpen(false);
-  const isCurrent = (href: string) =>
-    pathname === href || pathname.startsWith(href);
+  // A section is current on its own pages and on any page its dropdown lists.
+  const isCurrent = (item: NavItem) =>
+    [item, ...item.children].some((link) => pathname.startsWith(link.href));
   return (
     <header className="bg-navy text-white">
       <a
@@ -45,7 +46,7 @@ export function SiteHeader() {
               <Link
                 href={item.href}
                 aria-current={pathname === item.href ? "page" : undefined}
-                className={`py-4 text-sm hover:text-white ${isCurrent(item.href) ? "text-white" : "text-[#c4d3df]"}`}
+                className={`py-4 text-sm hover:text-white ${isCurrent(item) ? "text-white" : "text-[#c4d3df]"}`}
               >
                 {item.label}
               </Link>

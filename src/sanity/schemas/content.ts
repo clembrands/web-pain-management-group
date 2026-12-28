@@ -254,8 +254,15 @@ export const contentTypes = [
         name: "name",
         type: "string",
         description:
-          "Display name as approved by PMG. Imported names are kept exactly as the live site shows them.",
+          "Name of the pain center, as approved by PMG. Imported names are kept exactly as the live site shows them.",
         validation: (r) => r.required(),
+      }),
+      defineField({
+        name: "hospital",
+        title: "Hospital name",
+        type: "string",
+        description:
+          "The hospital the center belongs to, shown on Our Partners and the state pages.",
       }),
       defineField({
         name: "state",
@@ -269,7 +276,7 @@ export const contentTypes = [
         name: "city",
         type: "string",
         description:
-          "Leave empty until PMG confirms it. Partners without a city show name and state only.",
+          "Use the hospital's own published address. Partners without a city show name and state only.",
       }),
       defineField({ name: "address", type: "text", rows: 3 }),
       defineField({ name: "phone", type: "string" }),

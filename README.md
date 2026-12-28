@@ -64,6 +64,7 @@ npm run verify:urls -- http://localhost:3000   # every crawled URL, against a ru
 | `inventory/`                           | Phase 1 crawl output. `README.md` there summarizes it.                                                                 |
 | `scripts/inventory/`                   | Re-runs the crawl (`npm run inventory:crawl`) and report (`npm run inventory:report`)                                  |
 | `scripts/verify-urls.mjs`              | Post-deploy check of every crawled URL                                                                                 |
+| `inventory/partner-hospitals.csv`      | The hospital, city, and state behind each partner center, with the source of each                                      |
 | `inventory/partners-to-confirm.csv`    | Partner issues as data; the import copies them into Sanity notes                                                       |
 | `deliverables/PMG-items-to-confirm.md` | The one list of facts and approvals to send PMG                                                                        |
 | `scripts/audit-site.ts`                | SEO/GEO audit of a running build (`npm run audit:site`); see `docs/seo-audit.md`                                       |

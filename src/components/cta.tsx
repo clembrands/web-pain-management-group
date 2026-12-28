@@ -26,7 +26,7 @@ export const ctas = {
     title: "Looking for pain care near you?",
     body: "Appointments are made directly with the hospital pain center. Find a PMG partner clinic in your state.",
     label: "Find a Clinic",
-    href: "/our-partners/",
+    href: "/find-a-clinic/",
     secondary: [{ label: "Browse pain education", href: "/pain-education/" }],
   },
 } as const;

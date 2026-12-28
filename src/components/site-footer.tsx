@@ -1,16 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
-import { primaryNav } from "@/lib/navigation";
+import { groupedNav } from "@/lib/navigation";
 import { contact, utilityPages } from "@/lib/routes";
 import { organization, scheduleCallHref } from "@/lib/site";
 
 // State pages would crowd the footer; they are listed on the Our Partners hub and site map.
-const footerChildren = (section: (typeof primaryNav)[number]) =>
+const footerChildren = (section: (typeof groupedNav)[number]) =>
   section.href === "/our-partners/" ? [] : section.children;
-const withLinks = primaryNav
+const withLinks = groupedNav
   .map((section) => ({ ...section, children: footerChildren(section) }))
   .filter((section) => section.children.length > 0);
-const standalone = primaryNav.filter(
+const standalone = groupedNav.filter(
   (section) => footerChildren(section).length === 0,
 );
 
@@ -88,7 +88,7 @@ export function SiteFooter() {
               </div>
             ))}
             {/* Sections with no footer sub-links (Our Partners lists its states on the hub;
-                Pain Education and News list articles) are grouped here, so no column is
+                News lists its posts) are grouped here, so no column is
                 a heading on its own. */}
             <div>
               <p className="text-sm font-semibold text-navy">More from PMG</p>
@@ -113,14 +113,6 @@ export function SiteFooter() {
                 Contact
               </Link>
               <ul className="mt-2 space-y-1 text-sm text-muted">
-                <li>
-                  <Link
-                    href="/our-partners/"
-                    className="inline-block py-0.5 hover:text-brand"
-                  >
-                    Find a Clinic
-                  </Link>
-                </li>
                 <li>
                   <a
                     href={organization.sameAs[0]}

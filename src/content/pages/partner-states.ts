@@ -12,12 +12,12 @@ export const stateIntros: Record<string, string[]> = {
     "If you run a hospital in Illinois and want to know how these programs were set up, PMG can walk you through the partnership model, from the first assessment to the ongoing management of the center.",
   ],
   indiana: [
-    "In Indiana, PMG partners with four hospitals. Decatur County Memorial Hospital in Greensburg runs the Decatur County Memorial Pain Management Center. Hancock Regional Hospital in Greenfield operates Hancock Pain Management. Putnam County Hospital in Greencastle hosts the Putnam County Hospital Pain Management Center. Perry County Memorial is listed by name only, and its website is linked below.",
+    "In Indiana, PMG partners with four hospitals. Decatur County Memorial Hospital in Greensburg runs the Decatur County Memorial Pain Management Center. Hancock Regional Hospital in Greenfield operates Hancock Pain Management. Putnam County Hospital in Greencastle hosts the Putnam County Hospital Pain Management Center. Perry County Memorial Hospital is the fourth, and its website is linked below.",
     "Greenfield sits east of Indianapolis and Greencastle to its west, while Greensburg is in southeastern Indiana, so the partner centers cover several parts of the state.",
     "Phone numbers are shown for the Greensburg, Greenfield, and Greencastle programs. Call the center directly to ask about referrals and appointments, or follow the hospital website for directions and hours.",
   ],
   kentucky: [
-    "Five Kentucky hospitals partner with PMG. Harrison Memorial Pain Management serves Cynthiana. Ohio County Hospital in Hartford runs Ohio County Pain Care. Twin Lakes Regional Medical Center in Leitchfield houses the Twin Lakes Pain Management Center in its Kelley Medical Building. Meadowview Regional Medical Center operates Meadowview Interventional Pain Management, and Breckinridge Health runs the Breckinridge Health Pain Management Center.",
+    "Five Kentucky hospitals partner with PMG. Harrison Memorial Pain Management serves Cynthiana. Ohio County Hospital in Hartford runs Ohio County Pain Care. Owensboro Health Twin Lakes Medical Center in Leitchfield houses the Twin Lakes Pain Management Center. Meadowview Regional Medical Center operates Meadowview Interventional Pain Management, and Breckinridge Health runs the Breckinridge Health Pain Management Center.",
     "Hartford and Leitchfield are in the western half of the state, and Cynthiana lies north of Lexington. Each center is listed below with its phone number and hospital website where the directory has them.",
     "These programs carry their hospitals' names because they are hospital services. A patient, family member, or referring physician should contact the hospital's pain center to arrange a visit.",
   ],
@@ -36,7 +36,7 @@ export const stateIntros: Record<string, string[]> = {
   ],
   ohio: [
     "Ohio is home to PMG's largest group of partner hospitals, and to PMG itself, which is based in Findlay. Blanchard Valley Hospital in Findlay runs the Blanchard Valley Pain Management Centers.",
-    "Across northwest Ohio, partners include Henry County Hospital in Napoleon, Parkview in Bryan, Paulding County Hospital in Paulding, Van Wert County Hospital in Van Wert, and the Grand Lake Pain Management Center in St. Marys. Near Lake Erie are Magruder Hospital in Port Clinton and Fisher-Titus Medical Center in Norwalk, and in north-central Ohio, UH Samaritan in Ashland and Avita's Galion Community Hospital.",
+    "Across northwest Ohio, partners include Henry County Hospital in Napoleon, Parkview in Bryan, Paulding County Hospital in Paulding, OhioHealth Van Wert Hospital in Van Wert, and the Grand Lake Pain Management Center in St. Marys. Near Lake Erie are Magruder Hospital in Port Clinton and Fisher-Titus Medical Center in Norwalk, and in north-central Ohio, UH Samaritan in Ashland and Avita's Galion Hospital.",
     "In central Ohio, Knox Community Hospital in Mt. Vernon, Madison Health in London host programs, as does Memorial Pain Solutions in Marysville. Farther west and south are Wayne Healthcare in Greenville, Clinton Memorial in Wilmington, and Adams County Regional Medical Center in Seaman, home to ACRMC Restorative Pain Care. Crystal Clinic Orthopaedic Center in Akron and Southeastern Pain Management complete the list.",
   ],
   pennsylvania: [

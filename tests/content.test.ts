@@ -53,12 +53,13 @@ const LINK = /\[([^\]]+)\]\(([^)]+)\)/g;
 const allowedNumbers = [
   // Patrick J. Martin's verbatim testimonial on the live site.
   "started its program with PMG in 2009",
-  // Cited source: CDC, MMWR 67(36), 2018, 2016 data (PMG's deck, slide 3).
-  "50 million",
-  "19.6 million",
-  "Morbidity and Mortality Weekly Report, 2018",
-  "2016 data",
-  "mm6736a2",
+  // Cited source: CDC, National Health Interview Survey (see painBurden in pmg-deck.ts).
+  "20.8%",
+  "8.5%",
+  "National Health Interview Survey, 2025 and 2023",
+  "National Health Interview Survey, 2025",
+  "chronic pain (2025)",
+  "every day (2023)",
   // Source line and periods of the figures PMG stated in writing.
   pmgSource,
   ...Object.values(pmgFigures).map((f) => f.period),

@@ -1,4 +1,4 @@
-// Partner data must match the live site exactly until PMG confirms changes.
+// Center names must match the live site exactly until PMG confirms changes.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
@@ -45,17 +45,50 @@ test("all 40 partners, names as on the live site with PMG's corrections", () => 
   );
 });
 
+// inventory/partner-hospitals.csv: the hospital, city, and state behind every center, each
+// read at the source it lists (Dec 28, 2026), after PMG asked for hospital names with city
+// and state (Cole McMath, Pastel, Dec 22, 2026).
+const sourced = readFileSync(
+  new URL("../inventory/partner-hospitals.csv", import.meta.url),
+  "utf8",
+)
+  .trim()
+  .split("\n")
+  .slice(1)
+  .map((line) =>
+    [...line.matchAll(/("(?:[^"]|"")*"|[^,]*)(?:,|$)/g)].map((m) =>
+      m[1].replace(/^"|"$/g, ""),
+    ),
+  );
+
+test("every partner has the hospital, city, and state in the sourced list", () => {
+  const abbr = new Map(partnerStates.map((s) => [s.slug as string, s.abbr]));
+  assert.deepEqual(
+    partnerHospitals.map((p) => [
+      p.name,
+      p.hospital,
+      p.city,
+      abbr.get(p.state),
+    ]),
+    sourced.map(([name, hospital, city, state]) => [
+      name,
+      hospital,
+      city,
+      state,
+    ]),
+  );
+  for (const [name, , , , source] of sourced) assert.ok(source, name);
+});
+
 // Cities PMG corrected (Cole McMath, Pastel, Dec 17, 2026).
 const pmgCityCorrections: Record<string, string> = {
   "MEADOWVIEW INTERVENTIONAL PAIN MANAGEMENT": "Maysville",
 };
 
-test("a city appears only where the live site gave one, never a suggestion", () => {
-  for (const [i, p] of partnerHospitals.entries()) {
-    assert.equal(p.city ?? "", pmgCityCorrections[p.name] ?? live[i].city, p.name);
-    if (live[i].suggested) assert.equal(p.city, undefined, p.name);
-  }
-  assert.equal(partnerHospitals.filter((p) => p.city).length, 30);
+test("a city the live site gives is kept, with PMG's corrections", () => {
+  for (const [i, p] of partnerHospitals.entries())
+    if (live[i].city)
+      assert.equal(p.city, pmgCityCorrections[p.name] ?? live[i].city, p.name);
 });
 
 test("every partner state has partners, a map shape, and a page", () => {
