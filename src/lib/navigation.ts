@@ -17,21 +17,24 @@ export const primaryNav: NavItem[] = sections.map((s) => ({
 
 const findAClinic = { href: "/find-a-clinic/", label: "Find a Clinic" };
 const painEducation = { href: "/pain-education/", label: "Pain Education" };
+const patientTestimonials = {
+  href: "/patient-testimonials/",
+  label: "Patient Testimonials",
+};
 
-// Everything for patients under one name (Cole McMath, Pastel, Dec 22, 2026). Patient
-// testimonials join here once PMG supplies them.
+// Everything for patients under one name (Cole McMath, Pastel, Dec 22, 2026).
 export const patientNav: NavItem = {
   href: findAClinic.href,
   label: "For Patients",
-  children: [findAClinic, painEducation],
+  children: [findAClinic, patientTestimonials, painEducation],
 };
 const isPatientSection = (item: NavItem) =>
   patientNav.children.some((c) => c.href === item.href);
 
-// The sections with Find a Clinic and Pain Education folded into For Patients.
+// The patient sections folded into For Patients, which stands where Find a Clinic does.
 export const groupedNav: NavItem[] = primaryNav
-  .filter((item) => item.href !== painEducation.href)
-  .map((item) => (isPatientSection(item) ? patientNav : item));
+  .filter((item) => !isPatientSection(item) || item.href === patientNav.href)
+  .map((item) => (item.href === patientNav.href ? patientNav : item));
 
 // The header shows six items so the row fits a laptop: News folds into the About dropdown
 // (its page and URL are unchanged; the footer still lists it as a section).

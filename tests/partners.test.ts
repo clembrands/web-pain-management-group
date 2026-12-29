@@ -111,3 +111,39 @@ test("each old /em_portfolios/ page redirects to its partner's state page", () =
     assert.equal(r?.destination, `/our-partners/${p.state}/`, p.name);
   }
 });
+
+test("hospital websites and Google profiles match the sourced list", () => {
+  assert.deepEqual(
+    partnerHospitals.map((p) => [
+      p.name,
+      p.hospitalWebsite,
+      p.googleProfile ?? "",
+    ]),
+    sourced.map(([name, , , , , site, profile]) => [name, site, profile]),
+  );
+  for (const p of partnerHospitals)
+    assert.match(p.hospitalWebsite ?? "", /^https:\/\//, p.name);
+});
+
+// Cole McMath's list, Dec 29, 2026. No other center links to a Google profile.
+test("only the 11 centers PMG approved link to a Google profile", () => {
+  assert.deepEqual(
+    partnerHospitals
+      .filter((p) => p.googleProfile)
+      .map((p) => p.name)
+      .sort(),
+    [
+      "Avita Pain Management",
+      "Blanchard Valley Pain Management Centers",
+      "Edgerton Hospital Pain & Spine Center",
+      "Edgewood Pain Management Center",
+      "Grand Lake PAIN MANAGEMENT CENTER",
+      "Hancock Pain Management",
+      "Hardin Medical Center",
+      "MASSAC Hospital",
+      "RHEA PAIN MANAGEMENT CENTER",
+      "TWIN LAKES PAIN MANAGEMENT CENTER",
+      "VAN WERT COUNTY PAIN MANAGEMENT CENTER",
+    ],
+  );
+});

@@ -102,7 +102,7 @@ each build phase finds them. **Blockers** stop the launch; the rest can follow w
       is not medical advice. Talk to your physician about your symptoms and whether a
       treatment is right for you."
 - [ ] Medical reviewer named in Sanity for each article, if PMG wants one shown.
-- [ ] PMG's clinician reviews the copy added around the articles and on the state pages:
+- [ ] PMG's clinician reviews the copy added around the articles and on Find a Clinic:
       `src/content/pages/education-links.ts` (where care is offered, talking to your
       physician, category introductions), `src/content/pages/patient-faqs.ts` (appointment,
       referral and hospital questions), and the plain-language definitions in

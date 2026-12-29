@@ -1,15 +1,16 @@
 import type { Question } from "./partnership.ts";
 
-// Patient questions on the state pages. Each answer restates facts already on the site:
-// the centers are hospital services, patients arrive by referral from primary care, and
-// appointments are made directly with the center. `{state}` is replaced per page.
-export const stateFaqs: Question[] = [
+// Questions for patients and families, shown once on Find a Clinic. They were repeated on
+// the ten state pages until PMG asked to keep patient content under For Patients (call of
+// Dec 29, 2026). Each answer restates facts already on the site: the centers are hospital
+// services, patients arrive by referral from primary care, and appointments are made
+// directly with the center.
+export const patientFaqs: Question[] = [
   {
     id: "appointment",
-    question:
-      "How do I make an appointment at a PMG partner center in {state}?",
+    question: "How do I make an appointment at a PMG partner center?",
     answer: [
-      "Appointments are made directly with the hospital pain management center, not through PMG. Each center in {state} is listed on this page with its phone number and hospital website where the directory has them.",
+      "Appointments are made directly with the hospital pain management center, not through PMG. Every center is listed on this page, with its phone number where the directory has one. Each state's page also links to the hospital websites.",
     ],
   },
   {
@@ -27,9 +28,3 @@ export const stateFaqs: Question[] = [
     ],
   },
 ];
-
-export const fillState = (q: Question, state: string): Question => ({
-  ...q,
-  question: q.question.replaceAll("{state}", state),
-  answer: q.answer.map((a) => a.replaceAll("{state}", state)),
-});

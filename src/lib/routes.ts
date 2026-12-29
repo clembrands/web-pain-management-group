@@ -232,6 +232,15 @@ export const sections: SiteRoute[] = [
     status: "draft",
   }),
   route({
+    path: "/patient-testimonials/",
+    title: "Patient Testimonials",
+    description:
+      "What patients say about hospital-based pain centers that partner with Pain Management Group: Google reviews in full, with the name of each center.",
+    audience: "patient",
+    phase: 5,
+    status: "draft",
+  }),
+  route({
     path: "/pain-education/",
     title: "Pain Education",
     description:

@@ -26,7 +26,7 @@ test("titles and meta descriptions are unique", () => {
   }
 });
 
-test("Rev 2.0 structure plus Find a Clinic: eight primary sections, 10 state pages, nothing deeper than two clicks", () => {
+test("Rev 2.0 structure plus the For Patients pages: nine primary sections, 10 state pages, nothing deeper than two clicks", () => {
   assert.deepEqual(
     sections.map((s) => s.path),
     [
@@ -36,6 +36,8 @@ test("Rev 2.0 structure plus Find a Clinic: eight primary sections, 10 state pag
       "/providers/",
       // Added for the For Patients menu (Cole McMath, Pastel, Dec 22, 2026).
       "/find-a-clinic/",
+      // Agreed on the call of Dec 29, 2026.
+      "/patient-testimonials/",
       "/pain-education/",
       "/about-us/",
       "/news/",

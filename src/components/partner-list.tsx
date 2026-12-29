@@ -16,10 +16,24 @@ export const hospitalName = (p: PartnerHospital) => p.hospital ?? p.name;
 export const byHospitalName = (a: PartnerHospital, b: PartnerHospital) =>
   hospitalName(a).localeCompare(hospitalName(b));
 
+// A hospital's name, linked to the hospital's own website where the record has one.
+function HospitalName({ partner }: { partner: PartnerHospital }) {
+  if (!partner.hospitalWebsite) return hospitalName(partner);
+  return (
+    <a
+      href={partner.hospitalWebsite}
+      className="underline decoration-brand/40 underline-offset-4 hover:text-brand"
+    >
+      {hospitalName(partner)}
+    </a>
+  );
+}
+
 const telHref = (phone: string) => `tel:${phone.replace(/[^\d]/g, "")}`;
 
 // Every partner in columns, grouped by state. Our Partners lists hospitals for hospital
-// leaders; Find a Clinic lists the pain centers, with their phone numbers, for patients.
+// leaders; Find a Clinic lists the pain centers, with their phone numbers and
+// Google profiles, for patients.
 export function PartnerDirectory({
   partners,
   show,
@@ -45,7 +59,9 @@ export function PartnerDirectory({
               {show === "hospitals"
                 ? inState.sort(byHospitalName).map((p) => (
                     <li key={p.name}>
-                      <span className="text-ink">{hospitalName(p)}</span>
+                      <span className="text-ink">
+                        <HospitalName partner={p} />
+                      </span>
                       {partnerLocation(p) && (
                         <span className="block text-xs text-muted">
                           {partnerLocation(p)}
@@ -66,14 +82,27 @@ export function PartnerDirectory({
                           {partnerLocation(p)}
                         </span>
                       )}
-                      {p.phone && (
-                        <a
-                          href={telHref(p.phone)}
-                          className="inline-flex min-h-6 items-center text-xs font-medium text-brand underline underline-offset-4"
-                        >
-                          {p.phone}
-                          <span className="sr-only"> for {p.name}</span>
-                        </a>
+                      {(p.phone || p.googleProfile) && (
+                        <span className="flex flex-wrap gap-x-4">
+                          {p.phone && (
+                            <a
+                              href={telHref(p.phone)}
+                              className="inline-flex min-h-6 items-center text-xs font-medium text-brand underline underline-offset-4"
+                            >
+                              {p.phone}
+                              <span className="sr-only"> for {p.name}</span>
+                            </a>
+                          )}
+                          {p.googleProfile && (
+                            <a
+                              href={p.googleProfile}
+                              className="inline-flex min-h-6 items-center text-xs font-medium text-brand underline underline-offset-4"
+                            >
+                              Google profile
+                              <span className="sr-only"> for {p.name}</span>
+                            </a>
+                          )}
+                        </span>
                       )}
                     </li>
                   ))}
@@ -90,7 +119,9 @@ export function PartnerCard({ partner }: { partner: PartnerHospital }) {
   const hospital = hospitalName(partner);
   return (
     <li className="border-t border-line py-6">
-      <h3 className="text-lg font-medium text-navy">{hospital}</h3>
+      <h3 className="text-lg font-medium text-navy">
+        <HospitalName partner={partner} />
+      </h3>
       {partner.name !== hospital && (
         <p className="mt-1 text-sm text-ink">{partner.name}</p>
       )}

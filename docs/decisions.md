@@ -228,6 +228,21 @@ on it (`docs/seo-geo-sitemap.md`, `docs/photography-direction.md`) are supersede
 - **Chronic pain figures** move from CDC's 2016 data to 2025 (20.8%). CDC has no 2025 figure
   for high-impact chronic pain, so Home shows its newest, 2023 (8.5%), labeled as 2023.
 
+## Call with PMG, December 29, 2026
+
+- **Patient Testimonials** (`/patient-testimonials/`) joins For Patients: whole Google
+  reviews from the approved profiles, word for word, credited to the pain center and never
+  to the reviewer. Reviews that name a person or give health details are left out
+  (`inventory/patient-reviews.csv`). The credit reads "Google review", set once in
+  `src/content/patient-reviews.ts`, because Google does not verify that a reviewer was a
+  patient.
+- **Find a Clinic** links to the Google Business Profile of the 11 centers on Cole McMath's
+  list, always the pain program's profile. Other centers have no profile link.
+- **Our Partners** and the state pages link each hospital's name to its own website.
+- **Patient questions** appear once, on Find a Clinic, instead of on ten state pages. The
+  state pages have a place for hospital leaders' questions (`stateLeaderFaqs` in
+  `src/content/pages/partner-states.ts`) that shows nothing until PMG supplies them.
+
 ## Review-build routes (301)
 
 | Review route                                   | Rev 2.0 destination                             |

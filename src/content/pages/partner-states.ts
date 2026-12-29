@@ -1,3 +1,10 @@
+import type { Question } from "./partnership.ts";
+
+// Questions hospital leaders ask, by state slug, shown at the end of that state's page. Empty
+// until PMG supplies them (Cole McMath is asking Brad, call of Dec 29, 2026); a state with
+// none shows no FAQ section. Patient questions are on Find a Clinic.
+export const stateLeaderFaqs: Record<string, Question[]> = {};
+
 // Intros for the 10 state pages. Each is specific to that state's partner hospitals and
 // uses only facts from the partner data (inventory/partners.csv): center names, their host
 // hospitals, cities where the live site gives one, and which listings carry a phone or

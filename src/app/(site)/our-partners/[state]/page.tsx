@@ -3,11 +3,10 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
 import { PageShell } from "@/components/page-shell";
 import { PageFaqs } from "@/components/page-faqs";
-import { fillState, stateFaqs } from "@/content/pages/patient-faqs";
 import { PartnerMap } from "@/components/partner-map";
 import { byHospitalName, PartnerCard } from "@/components/partner-list";
 import { partnerStates } from "@/content/legacy/states";
-import { stateIntros } from "@/content/pages/partner-states";
+import { stateIntros, stateLeaderFaqs } from "@/content/pages/partner-states";
 import { getPartnerHospitals } from "@/sanity/lib/content";
 import { absoluteUrl, routeMetadata } from "@/lib/seo";
 
@@ -113,10 +112,10 @@ export default async function StatePage({ params }: Props) {
           </nav>
         </div>
       </section>
+      {/* Shows nothing until PMG supplies questions for the state. */}
       <PageFaqs
-        eyebrow="For patients and families"
-        title={`Visiting a partner center in ${state.name}`}
-        questions={stateFaqs.map((q) => fillState(q, state.name))}
+        title={`Partnering with PMG in ${state.name}`}
+        questions={stateLeaderFaqs[slug] ?? []}
       />
     </PageShell>
   );

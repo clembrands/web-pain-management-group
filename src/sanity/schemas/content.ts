@@ -282,8 +282,24 @@ export const contentTypes = [
       defineField({ name: "phone", type: "string" }),
       defineField({
         name: "website",
+        title: "Pain program page",
         type: "url",
         validation: (r) => r.uri({ scheme: ["http", "https"] }),
+      }),
+      defineField({
+        name: "hospitalWebsite",
+        title: "Hospital website",
+        type: "url",
+        description: "Linked from the hospital's name on Our Partners.",
+        validation: (r) => r.uri({ scheme: ["http", "https"] }),
+      }),
+      defineField({
+        name: "googleProfile",
+        title: "Google Business Profile",
+        type: "url",
+        description:
+          "The pain program's profile, not the hospital's. Shown on Find a Clinic. Only add profiles PMG has approved.",
+        validation: (r) => r.uri({ scheme: ["https"] }),
       }),
       defineField({
         name: "logo",
