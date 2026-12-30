@@ -110,7 +110,7 @@ export const partnershipPages: Record<string, EditorialContent> = {
         title: "Why focus on chronic pain?",
         paragraphs: [
           `About one in five U.S. adults (${painBurden.chronic}) lives with chronic pain, meaning pain on most days or every day (${painBurden.chronicSource}). Despite the need, many hospitals lack an organized system for pain management.`,
-          "Chronic pain touches more than one department. Patients turn up in the emergency department and in primary care, or leave the community to find help. A hospital-based pain management center gives them one place to go. Because the center is part of the hospital rather than a separate private practice, patients stay within the hospital's records, referrals, and follow-up care.",
+          "Chronic pain touches more than one hospital department. Patients turn up in the emergency department and in primary care, or leave the community to find help. A hospital-based pain management center gives them one place to go. Because the center is part of the hospital rather than a separate private practice, patients stay within the hospital's records, referrals, and follow-up care.",
           "A fragmented approach, without the right clinical model, shows up across the hospital as five problems:",
         ],
         cards: hospitalChallenges,
