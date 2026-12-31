@@ -1,8 +1,7 @@
 import type { Media } from "./pages/partnership.ts";
 
-// Hero photographs by page. All are concept images (AI-generated, no identifiable people,
-// no signage) standing in for PMG photography; the caption names them for the launch
-// check and each is on the launch checklist. PageShell shows them in navy duotone.
+// Hero photographs by page. Concept images are temporary until PMG photography
+// is confirmed. PageShell shows them in navy duotone.
 const concept = "Concept photography · final PMG imagery to follow";
 const image = (file: string, alt: string): Media => ({
   src: `/assets/hero/${file}.jpg`,
@@ -11,10 +10,11 @@ const image = (file: string, alt: string): Media => ({
 });
 
 export const heroImages: Record<string, Media> = {
-  "/partnership/": image(
-    "partnership",
-    "The lit main entrance of a community hospital at dusk",
-  ),
+  "/partnership/": {
+    src: "/assets/partner-photos/edgerton-hospital.webp",
+    alt: "The main entrance of Edgerton Hospital in Wisconsin",
+    caption: "Edgerton Hospital, Wisconsin",
+  },
   "/partnership/how-it-works/": image(
     "how-it-works",
     "Hospital and PMG leaders reviewing printed program plans at a conference table",
